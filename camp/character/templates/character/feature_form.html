@@ -75,7 +75,7 @@
     <div class="d-print-none">
     <h3>Details</h3>
     {% for explanation in explain_ranks %}
-    <p>{{ explanation | markdown }}</p>
+    <p>{{ explanation|feature_markdown:feature_base }}</p>
     {% endfor %}
     </div>
     {% endif %}
